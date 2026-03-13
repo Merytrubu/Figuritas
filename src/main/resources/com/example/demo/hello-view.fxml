@@ -1,35 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.*?>
+<?import java.lang.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
-<?import javafx.scene.paint.*?>
 <?import javafx.scene.shape.*?>
 
-<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.example.demo.HelloController">
-    <padding>
-        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
-    </padding>
+<Pane prefHeight="281.0" prefWidth="542.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.HelloController">
 
-    <Label fx:id="welcomeText" />
-   <Circle fx:id="circulo" radius="100.0" stroke="BLACK" strokeType="INSIDE">
-      <fill>
-         <LinearGradient endX="1.0" endY="1.0">
-            <stops>
-               <Stop>
-                  <color>
-                     <Color red="0.7200857996940613" green="0.2741130590438843" blue="0.8315789699554443" />
-                  </color>
-               </Stop>
-               <Stop offset="1.0">
-                  <color>
-                     <Color red="0.023359324783086777" green="9.74658876657486E-4" blue="0.05263157933950424" />
-                  </color>
-               </Stop>
-            </stops>
-         </LinearGradient>
-      </fill>
-   </Circle>
-    <Button onAction="#mostrarCirculo" text="Aparece" />
-   <Button mnemonicParsing="false" onAction="#nomostrarCirculo" text="Desaparece" />
-</VBox>
+    <Circle fx:id="circulo" centerX="200" centerY="150" fill="mediumpurple" layoutX="-113.0" layoutY="-60.0" radius="54.0" />
+
+    <Button layoutX="37.0" layoutY="181.0" onAction="#mostrarCirculo" text="Círculo aparece" />
+
+    <Button layoutX="28.0" layoutY="217.0" onAction="#nomostrarCirculo" text="Círculo desaparece" />
+
+    <Rectangle fx:id="rectangulo" fill="cornflowerblue" height="95.0" layoutX="41.0" layoutY="-307.0" width="137.0" x="150" y="350" />
+   <Button layoutX="189.0" layoutY="217.0" mnemonicParsing="false" text="Rectangulo desaparece" />
+   <Button layoutX="199.0" layoutY="181.0" mnemonicParsing="false" text="Rectangulo aparece" />
+   <Polygon fill="#dfb366" layoutX="434.0" layoutY="100.0" stroke="#bca954" strokeType="INSIDE">
+     <points>
+       <Double fx:value="-50.0" />
+       <Double fx:value="40.0" />
+       <Double fx:value="50.0" />
+       <Double fx:value="40.0" />
+       <Double fx:value="0.0" />
+       <Double fx:value="-60.0" />
+     </points>
+   </Polygon>
+   <Button layoutX="378.0" layoutY="181.0" mnemonicParsing="false" text="Triangulo aparece" />
+   <Button layoutX="369.0" layoutY="217.0" mnemonicParsing="false" text="Triangulo desaparece" />
+
+</Pane>
