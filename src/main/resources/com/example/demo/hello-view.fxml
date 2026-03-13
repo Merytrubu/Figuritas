@@ -7,16 +7,16 @@
 
 <Pane prefHeight="281.0" prefWidth="542.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.HelloController">
 
-    <Circle fx:id="circulo" centerX="200" centerY="150" fill="mediumpurple" layoutX="-113.0" layoutY="-60.0" radius="54.0" />
+    <Circle fx:id="circulo" centerX="200" centerY="150" fill="mediumpurple" layoutX="-113.0" layoutY="-60.0" radius="54.0" visible="false" />
 
     <Button layoutX="37.0" layoutY="181.0" onAction="#mostrarCirculo" text="Círculo aparece" />
 
     <Button layoutX="28.0" layoutY="217.0" onAction="#nomostrarCirculo" text="Círculo desaparece" />
 
-    <Rectangle fx:id="rectangulo" fill="cornflowerblue" height="95.0" layoutX="41.0" layoutY="-307.0" width="137.0" x="150" y="350" />
-   <Button layoutX="189.0" layoutY="217.0" mnemonicParsing="false" text="Rectangulo desaparece" />
-   <Button layoutX="199.0" layoutY="181.0" mnemonicParsing="false" text="Rectangulo aparece" />
-   <Polygon fill="#dfb366" layoutX="434.0" layoutY="100.0" stroke="#bca954" strokeType="INSIDE">
+    <Rectangle fx:id="rectangulo" fill="cornflowerblue" height="95.0" layoutX="41.0" layoutY="-307.0" visible="false" width="137.0" x="150" y="350" />
+   <Button layoutX="189.0" layoutY="217.0" mnemonicParsing="false" onAction="#nomostrarRectangulo" text="Rectangulo desaparece" />
+   <Button layoutX="199.0" layoutY="181.0" mnemonicParsing="false" onAction="#mostrarRectangulo" text="Rectangulo aparece" />
+   <Polygon fx:id="triangulo" fill="#dfb366" layoutX="434.0" layoutY="100.0" stroke="#bca954" strokeType="INSIDE" visible="false">
      <points>
        <Double fx:value="-50.0" />
        <Double fx:value="40.0" />
@@ -26,7 +26,7 @@
        <Double fx:value="-60.0" />
      </points>
    </Polygon>
-   <Button layoutX="378.0" layoutY="181.0" mnemonicParsing="false" text="Triangulo aparece" />
-   <Button layoutX="369.0" layoutY="217.0" mnemonicParsing="false" text="Triangulo desaparece" />
+   <Button layoutX="378.0" layoutY="181.0" mnemonicParsing="false" onAction="#mostrarTriangulo" text="Triangulo aparece" />
+   <Button layoutX="369.0" layoutY="217.0" mnemonicParsing="false" onAction="#nomostrarTriangulo" text="Triangulo desaparece" />
 
 </Pane>
